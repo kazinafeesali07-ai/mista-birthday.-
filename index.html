@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Mista</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#ff5f8a,#ff87ab,#ffb3c6);
+  overflow:hidden;
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-50px;
+  color:rgba(255,255,255,0.7);
+  animation: floatUp linear infinite;
+}
+@keyframes floatUp{
+  from{transform:translateY(0) scale(1); opacity:1;}
+  to{transform:translateY(-120vh) scale(1.5); opacity:0;}
+}
+
+/* Card */
+.card{
+  max-width:750px;
+  padding:40px;
+  border-radius:25px;
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(15px);
+  text-align:center;
+  color:#fff;
+  box-shadow:0 30px 60px rgba(0,0,0,0.3);
+  animation: zoomIn 1.5s ease;
+}
+
+@keyframes zoomIn{
+  from{opacity:0; transform:scale(0.85);}
+  to{opacity:1; transform:scale(1);}
+}
+
+/* Name animation */
+.name{
+  font-size:42px;
+  font-weight:700;
+  margin-bottom:10px;
+  color:#fff;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 5px #fff;}
+  to{text-shadow:0 0 20px #ffdee9, 0 0 30px #ffc3d6;}
+}
+
+h1{
+  font-size:34px;
+  margin-bottom:20px;
+  animation: fadeDown 1.5s ease;
+}
+
+@keyframes fadeDown{
+  from{opacity:0; transform:translateY(-20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.message{
+  font-size:18px;
+  line-height:1.9;
+  margin-bottom:25px;
+  animation: fadeUp 2s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.divider{
+  width:90px;
+  height:4px;
+  background:#fff;
+  margin:30px auto;
+  border-radius:10px;
+  animation: expand 1.5s ease;
+}
+
+@keyframes expand{
+  from{width:0;}
+  to{width:90px;}
+}
+
+.signature{
+  font-size:16px;
+  opacity:0.9;
+}
+
+.footer{
+  margin-top:25px;
+  font-size:14px;
+  opacity:0.85;
+}
+
+/* Mobile */
+@media(max-width:480px){
+  .name{font-size:32px;}
+  h1{font-size:28px;}
+  .message{font-size:16px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<script>
+for(let i=0;i<30;i++){
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤️";
+  h.style.left=Math.random()*100+"vw";
+  h.style.fontSize=(Math.random()*20+15)+"px";
+  h.style.animationDuration=(Math.random()*5+5)+"s";
+  document.body.appendChild(h);
+}
+</script>
+
+<div class="card">
+
+  <div class="name">Mista 💖</div>
+  <h1>Happy Birthday My Love 🎂</h1>
+
+  <div class="message">
+    Today isn’t just your birthday,<br>
+    it’s the day my world became more beautiful.<br>
+    <strong>Happy Birthday, my wife 💐</strong><br>
+    I’m so grateful for you. I love you endlessly.
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="message">
+    Happy Birthday, my love 🎂💖<br>
+    You are the most beautiful gift life has given me.<br>
+    My happiness begins with your smile,<br>
+    and my future is complete with you by my side.<br>
+    I love you always.
+  </div>
+
+  <div class="signature">
+    Forever yours ❤️
+  </div>
+
+  <div class="footer">
+    Created with love by Nafees
+  </div>
+</div>
+
+</body>
+</html>
